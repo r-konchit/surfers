@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+$stop called at time : 48955284 ns : File "C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sim_1/imports/CSE100/test_lab6_sync.v" Line 260
+INFO: xsimkernel Simulation Memory Usage: 48384 KB (Peak: 48384 KB), Simulation CPU Usage: 735968 ms

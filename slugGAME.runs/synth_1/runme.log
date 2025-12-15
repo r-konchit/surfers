@@ -1,0 +1,500 @@
+
+*** Running vivado
+    with args -log lab6_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source lab6_top.tcl
+
+
+ECHO is off.
+ECHO is off.
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source lab6_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 464.422 ; gain = 186.082
+Command: read_checkpoint -auto_incremental -incremental C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/utils_1/imports/synth_1/lab6_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/utils_1/imports/synth_1/lab6_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top lab6_top -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 18596
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1299.844 ; gain = 440.555
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'lab6_top' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/lab6_top.v:2]
+INFO: [Synth 8-6157] synthesizing module 'labVGA_clks' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:24]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:55]
+INFO: [Synth 8-6157] synthesizing module 'IBUF' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:73631]
+INFO: [Synth 8-6155] done synthesizing module 'IBUF' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:73631]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_ADV' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:82174]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 9.125000 - type: double 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKFBOUT_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKIN1_PERIOD bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 36.500000 - type: double 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT0_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT0_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT4_CASCADE bound to: FALSE - type: string 
+	Parameter COMPENSATION bound to: ZHOLD - type: string 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_ADV' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:82174]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:1951]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:1951]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:55]
+INFO: [Synth 8-6157] synthesizing module 'clkcntrl4' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:188]
+INFO: [Synth 8-6157] synthesizing module 'CB4CE_MXILINX_clkcntrl4' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:304]
+INFO: [Synth 8-6157] synthesizing module 'FTCE_MXILINX_clkcntrl4' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:274]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'XOR2' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:139043]
+INFO: [Synth 8-6155] done synthesizing module 'XOR2' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:139043]
+INFO: [Synth 8-6157] synthesizing module 'FDCE' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:40789]
+INFO: [Synth 8-6155] done synthesizing module 'FDCE' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:40789]
+INFO: [Synth 8-6155] done synthesizing module 'FTCE_MXILINX_clkcntrl4' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:274]
+INFO: [Synth 8-6157] synthesizing module 'AND4' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:1001]
+INFO: [Synth 8-6155] done synthesizing module 'AND4' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:1001]
+INFO: [Synth 8-6157] synthesizing module 'AND3' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:953]
+INFO: [Synth 8-6155] done synthesizing module 'AND3' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:953]
+INFO: [Synth 8-6157] synthesizing module 'AND2' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:905]
+INFO: [Synth 8-6155] done synthesizing module 'AND2' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:905]
+INFO: [Synth 8-6157] synthesizing module 'VCC' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:137428]
+INFO: [Synth 8-6155] done synthesizing module 'VCC' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:137428]
+INFO: [Synth 8-6155] done synthesizing module 'CB4CE_MXILINX_clkcntrl4' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:304]
+INFO: [Synth 8-6157] synthesizing module 'BUF' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:1897]
+INFO: [Synth 8-6155] done synthesizing module 'BUF' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:1897]
+INFO: [Synth 8-6155] done synthesizing module 'clkcntrl4' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:188]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:38]
+INFO: [Synth 8-6157] synthesizing module 'STARTUPE2' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:133907]
+	Parameter PROG_USR bound to: FALSE - type: string 
+	Parameter SIM_CCLK_FREQ bound to: 0.000000 - type: double 
+INFO: [Synth 8-6155] done synthesizing module 'STARTUPE2' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:133907]
+INFO: [Synth 8-6155] done synthesizing module 'labVGA_clks' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v:24]
+WARNING: [Synth 8-689] width (2) of port connection 'digsel' does not match port width (1) of module 'labVGA_clks' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/lab6_top.v:20]
+INFO: [Synth 8-6157] synthesizing module 'vga_pixel_address' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/vga_pixel_address.v:1]
+INFO: [Synth 8-6157] synthesizing module 'countUD16L' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/new/countUD16L.v:23]
+INFO: [Synth 8-6157] synthesizing module 'countUDL4' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/new/countUDL4.v:24]
+INFO: [Synth 8-6157] synthesizing module 'FDRE' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:41005]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'FDRE' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:41005]
+INFO: [Synth 8-6155] done synthesizing module 'countUDL4' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/new/countUDL4.v:24]
+INFO: [Synth 8-6155] done synthesizing module 'countUD16L' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/new/countUD16L.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'vga_pixel_address' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/vga_pixel_address.v:1]
+INFO: [Synth 8-6157] synthesizing module 'vga_sync_gen' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/vga_sync_gen.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'vga_sync_gen' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/vga_sync_gen.v:1]
+INFO: [Synth 8-6157] synthesizing module 'energy_controller' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/energy_controller.v:3]
+INFO: [Synth 8-6157] synthesizing module 'FDRE__parameterized0' [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:41005]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'FDRE__parameterized0' (0#1) [C:/Xilinx/Vivado/2023.2/scripts/rt/data/unisim_comp.v:41005]
+INFO: [Synth 8-6155] done synthesizing module 'energy_controller' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/energy_controller.v:3]
+INFO: [Synth 8-6157] synthesizing module 'slug_position' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/slug_position.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'slug_position' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/slug_position.v:2]
+INFO: [Synth 8-6157] synthesizing module 'blink_divider6' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/blink_divider6.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'blink_divider6' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/blink_divider6.v:22]
+INFO: [Synth 8-6157] synthesizing module 'track_open_schedule' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/track_open_schedule.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'track_open_schedule' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/track_open_schedule.v:2]
+INFO: [Synth 8-6157] synthesizing module 'train_track' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/train_track.v:21]
+INFO: [Synth 8-6157] synthesizing module 'lfsr' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/new/lfsr.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'lfsr' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/new/lfsr.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'train_track' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/train_track.v:21]
+INFO: [Synth 8-6157] synthesizing module 'vga_color_gen' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/vga_color_gen.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'vga_color_gen' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/vga_color_gen.v:22]
+INFO: [Synth 8-6157] synthesizing module 'score_counter' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/score_counter.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'score_counter' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/score_counter.v:22]
+WARNING: [Synth 8-689] width (1) of port connection 'tens_q' does not match port width (4) of module 'score_counter' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/lab6_top.v:186]
+INFO: [Synth 8-6157] synthesizing module 'tenOne' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/tenOne.v:26]
+INFO: [Synth 8-6157] synthesizing module 'hex7seg' [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/new/hex7seg.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'hex7seg' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/imports/new/hex7seg.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'tenOne' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/tenOne.v:26]
+INFO: [Synth 8-6155] done synthesizing module 'lab6_top' (0#1) [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/sources_1/new/lab6_top.v:2]
+WARNING: [Synth 8-7129] Port collide_any in module vga_color_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[2] in module lab6_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[1] in module lab6_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[0] in module lab6_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1415.277 ; gain = 555.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1415.277 ; gain = 555.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1415.277 ; gain = 555.988
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1415.277 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 51 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc]
+WARNING: [Vivado 12-584] No ports matched 'led[0]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:47]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:47]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[0]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:48]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:48]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[1]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:49]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:49]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[1]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:50]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:50]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[2]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:51]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:51]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[2]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:52]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:52]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[3]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:53]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:53]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[3]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:54]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:54]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[4]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:55]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:55]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[4]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:56]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:56]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[5]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:57]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:57]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[5]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:58]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:58]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[6]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:59]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:59]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[6]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:60]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:60]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[7]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:61]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:61]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[7]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:62]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:62]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[8]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:63]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:63]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[8]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:64]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:64]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[9]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:65]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:65]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[9]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:66]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:66]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[10]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:67]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:67]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[10]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:68]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:68]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[11]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:69]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:69]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[11]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:70]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:70]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[12]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:71]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:71]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[12]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:72]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:72]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[13]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:73]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:73]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[13]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:74]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:74]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[14]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:75]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:75]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[14]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:76]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:76]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[15]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:77]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:77]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[15]'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:78]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:78]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'dp'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:97]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:97]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'dp'. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:98]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc:98]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/ronko/CSE100/slugGAME/slugGAME.srcs/constrs_1/imports/CSE100/Basys3_Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/lab6_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/lab6_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1514.773 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 49 instances were transformed.
+  AND2 => LUT2: 12 instances
+  AND3 => LUT3: 6 instances
+  AND4 => LUT4: 6 instances
+  BUF => LUT1: 1 instance 
+  XOR2 => LUT2: 24 instances
+
+The system cannot find the path specified.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1514.773 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   11 Bit       Adders := 7     
+	   2 Input   10 Bit       Adders := 21    
+	   2 Input    9 Bit       Adders := 12    
+	   4 Input    8 Bit       Adders := 1     
+	   2 Input    7 Bit       Adders := 18    
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 60    
+	   4 Input      1 Bit         XORs := 6     
++---Muxes : 
+	   2 Input   10 Bit        Muxes := 13    
+	   2 Input    9 Bit        Muxes := 2     
+	   2 Input    7 Bit        Muxes := 24    
+	   2 Input    4 Bit        Muxes := 11    
+	   2 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 4     
+	   2 Input    1 Bit        Muxes := 26    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port collide_any in module vga_color_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[2] in module lab6_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[1] in module lab6_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[0] in module lab6_top is either unconnected or has no load
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_37/I_Q0/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_37/I_Q1/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_37/I_Q2/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_37/I_Q3/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_38/I_Q0/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_38/I_Q1/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_38/I_Q2/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_38/I_Q3/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_39/I_Q0/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_39/I_Q1/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_39/I_Q2/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_39/I_Q3/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_40/I_Q0/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_40/I_Q1/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_40/I_Q2/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_40/I_Q3/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_45/I_Q0/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_45/I_Q1/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_45/I_Q2/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_45/I_Q3/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_44/I_Q0/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_44/I_Q1/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_44/I_Q2/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (clk_generate/slowclk/XLXI_44/I_Q3/I_36_35) is unused and will be removed from module lab6_top.
+WARNING: [Synth 8-3332] Sequential element (hcounter/counter2/ff2) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (hcounter/counter2/ff3) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (hcounter/counter3/ff0) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (hcounter/counter3/ff1) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (hcounter/counter3/ff2) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (hcounter/counter3/ff3) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (vcounter/counter2/ff2) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (vcounter/counter2/ff3) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (vcounter/counter3/ff0) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (vcounter/counter3/ff1) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (vcounter/counter3/ff2) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (vcounter/counter3/ff3) is unused and will be removed from module vga_pixel_address.
+WARNING: [Synth 8-3332] Sequential element (loc0) is unused and will be removed from module slug_position.
+WARNING: [Synth 8-3332] Sequential element (counter2/ff0) is unused and will be removed from module countUD16L.
+WARNING: [Synth 8-3332] Sequential element (counter2/ff1) is unused and will be removed from module countUD16L.
+WARNING: [Synth 8-3332] Sequential element (counter2/ff2) is unused and will be removed from module countUD16L.
+WARNING: [Synth 8-3332] Sequential element (counter2/ff3) is unused and will be removed from module countUD16L.
+WARNING: [Synth 8-3332] Sequential element (counter3/ff0) is unused and will be removed from module countUD16L.
+WARNING: [Synth 8-3332] Sequential element (counter3/ff1) is unused and will be removed from module countUD16L.
+WARNING: [Synth 8-3332] Sequential element (counter3/ff2) is unused and will be removed from module countUD16L.
+WARNING: [Synth 8-3332] Sequential element (counter3/ff3) is unused and will be removed from module countUD16L.
+WARNING: [Synth 8-3332] Sequential element (CNT/counter3/ff1) is unused and will be removed from module tenOne.
+WARNING: [Synth 8-3332] Sequential element (CNT/counter3/ff2) is unused and will be removed from module tenOne.
+WARNING: [Synth 8-3332] Sequential element (CNT/counter3/ff3) is unused and will be removed from module tenOne.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----------+------+
+|      |Cell       |Count |
++------+-----------+------+
+|1     |BUFG       |     3|
+|2     |CARRY4     |   101|
+|3     |LUT1       |     4|
+|4     |LUT2       |   194|
+|5     |LUT3       |   126|
+|6     |LUT4       |   319|
+|7     |LUT5       |   262|
+|8     |LUT6       |   295|
+|9     |MMCME2_ADV |     1|
+|10    |STARTUPE2  |     1|
+|11    |FDRE       |   460|
+|12    |IBUF       |     7|
+|13    |OBUF       |    25|
++------+-----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1514.773 ; gain = 655.484
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 53 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 1514.773 ; gain = 555.988
+Synthesis Optimization Complete : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1514.773 ; gain = 655.484
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 1514.773 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 103 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1514.773 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+The system cannot find the path specified.
+Synth Design complete | Checksum: 54520b4a
+INFO: [Common 17-83] Releasing license: Synthesis
+90 Infos, 94 Warnings, 34 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:42 ; elapsed = 00:00:46 . Memory (MB): peak = 1514.773 ; gain = 1047.371
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1514.773 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/ronko/CSE100/slugGAME/slugGAME.runs/synth_1/lab6_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file lab6_top_utilization_synth.rpt -pb lab6_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Nov 25 13:18:13 2025...

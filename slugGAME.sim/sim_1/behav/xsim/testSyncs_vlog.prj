@@ -1,0 +1,25 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../slugGAME.srcs/sources_1/new/blink_divider6.v" \
+"../../../../slugGAME.srcs/sources_1/imports/new/countUD16L.v" \
+"../../../../slugGAME.srcs/sources_1/imports/new/countUDL4.v" \
+"../../../../slugGAME.srcs/sources_1/new/energy_controller.v" \
+"../../../../slugGAME.srcs/sources_1/imports/new/hex7seg.v" \
+"../../../../slugGAME.srcs/sources_1/new/lab6_top.v" \
+"../../../../slugGAME.srcs/sources_1/imports/CSE100/labVGA_clks.v" \
+"../../../../slugGAME.srcs/sources_1/imports/new/lfsr.v" \
+"../../../../slugGAME.srcs/sources_1/new/score_counter.v" \
+"../../../../slugGAME.srcs/sources_1/new/slug_position.v" \
+"../../../../slugGAME.srcs/sources_1/new/tenOne.v" \
+"../../../../slugGAME.srcs/sources_1/new/track_open_schedule.v" \
+"../../../../slugGAME.srcs/sources_1/new/train_track.v" \
+"../../../../slugGAME.srcs/sources_1/new/vga_color_gen.v" \
+"../../../../slugGAME.srcs/sources_1/new/vga_pixel_address.v" \
+"../../../../slugGAME.srcs/sources_1/new/vga_sync_gen.v" \
+"../../../../slugGAME.srcs/sim_1/imports/CSE100/test_lab6_sync.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
